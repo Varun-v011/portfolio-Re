@@ -6,7 +6,7 @@ export const person = {
   name: 'Varun V',
   role: 'Full-stack developer',
   city: 'Chennai',
-  email: 'varun.v011@hotmail.com',
+  email: 'varun.vg.work@gmail.com',
   github: 'https://github.com/Varun-v011',
   linkedin: 'https://www.linkedin.com/in/varun-v-6b128b267/',
   resume: './Varun-resume.pdf',
